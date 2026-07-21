@@ -1,6 +1,4 @@
 
-config { type: "view",
-schema:"test_ds" }
+config { type: "table"}
 
-SELECT "Test" as name, 
-"Test 2" as name2
+SELECT "Dataform" as name, "GCP" as platform
