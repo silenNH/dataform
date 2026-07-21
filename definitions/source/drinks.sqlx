@@ -1,6 +1,6 @@
 config {
     type: "declaration",
-    database: "learnbigquery-502708.raw.drinks",
+    database: "learnbigquery-502708",
     schema: "raw",
     name: "drinks",
 }
